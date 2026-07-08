@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657535701584",
+    "project_id": "my-firebase-project-hasibul",
+    "storage_bucket": "my-firebase-project-hasibul.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657535701584:android:27a2d8505be4cdbdbef755",
+        "android_client_info": {
+          "package_name": "com.example.firebase_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBF8vsOBQCuUygXnqaCq79E36D4HgsKExc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
